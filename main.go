@@ -23,7 +23,7 @@ func main() {
 	inventoryService.AddStock(1111, 101, 10) // DC 1111, Product 101, 10 units
 
 	// userID := u1.ID
-	items := []models.Item{{ProductID: 101, Quantity: 2}}
+	items := []models.Item{{ProductID: 101, Quantity: 200}}
 	userLat, userLng := 28.6139, 77.2090
 	orderService := service.NewOrderService(userService, inventoryService)
 
